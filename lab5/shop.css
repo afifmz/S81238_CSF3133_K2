@@ -1,0 +1,220 @@
+
+/* =====================================
+   GENERAL PAGE STYLING
+===================================== */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    margin: 0;
+    padding: 0;
+
+    /* Background image from Lab 5.7 */
+    background-image: url("books.jpg");
+    background-repeat: no-repeat;
+    background-position: right top;
+    background-size: auto;
+    background-color: #FBF7F0;
+
+    color: #2C2C2C;
+}
+
+/* =====================================
+   HEADER WITH BACKGROUND IMAGE
+===================================== */
+
+header {
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.5),
+                        rgba(0, 0, 0, 0.5)),
+        url("bookstore-header.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    color: white;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+header h1 {
+    font-family: 'Merriweather', serif;
+    color: white;
+    font-size: 32px;
+    margin: 0;
+}
+
+header p {
+    font-family: 'Roboto', sans-serif;
+    line-height: 1.6;
+}
+
+/* =====================================
+   NAVIGATION BAR
+===================================== */
+
+nav {
+    background-color: #333;
+    overflow: hidden;
+}
+
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+}
+
+nav li {
+    float: left;
+}
+
+nav li a {
+    display: block;
+    color: white;
+    padding: 14px 16px;
+    text-decoration: none;
+}
+
+/* Navigation hover effect */
+nav li a:hover {
+    background-color: #111;
+}
+
+/* Active Home link */
+nav li a.active {
+    background-color: #04AA6D;
+    color: white;
+}
+
+/* =====================================
+   MAIN CONTENT
+===================================== */
+
+main {
+    width: 90%;
+    max-width: 1000px;
+    margin: 25px auto;
+    padding: 15px;
+    background-color: rgba(255, 255, 255, 0.9);
+}
+
+section {
+    padding: 10px;
+}
+
+h2 {
+    font-family: 'Merriweather', serif;
+    color: #1B4F72;
+    border-left: 4px solid #E67E22;
+    padding-left: 10px;
+}
+
+p {
+    font-family: 'Roboto', sans-serif;
+    line-height: 1.6;
+    text-align: justify;
+}
+
+/* =====================================
+   PRODUCT TABLE
+===================================== */
+
+#products {
+    border-collapse: collapse;
+    width: 100%;
+    margin-top: 20px;
+    background-color: white;
+}
+
+/* Table borders and padding */
+#products td,
+#products th {
+    border: 1px solid #ddd;
+    padding: 12px 10px;
+}
+
+/* Table header */
+#products th {
+    background-color: #1B4F72;
+    color: white;
+    text-transform: uppercase;
+    text-align: center;
+    padding-top: 12px;
+    padding-bottom: 12px;
+}
+
+/* Alternating row colours */
+#products tbody tr:nth-child(even) {
+    background-color: #F2F2F2;
+}
+
+/* Table hover effect */
+#products tbody tr:hover {
+    background-color: #ddd;
+    cursor: pointer;
+}
+
+/* Right-align price column */
+#products td.price {
+    text-align: right;
+}
+
+/* =====================================
+   FOOTER
+===================================== */
+
+footer {
+    background-color: #EFE6D8;
+    color: #333;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}
+
+footer p {
+    text-align: center;
+    margin: 5px;
+    font-size: 13px;
+}
+
+/* =====================================
+   RESPONSIVE DESIGN
+===================================== */
+
+@media screen and (max-width: 600px) {
+
+    header {
+        padding: 35px 10px;
+    }
+
+    header h1 {
+        font-size: 23px;
+    }
+
+    nav li {
+        float: none;
+    }
+
+    nav li a {
+        text-align: center;
+    }
+
+    main {
+        width: 95%;
+        padding: 10px;
+    }
+
+    #products {
+        font-size: 12px;
+    }
+
+    #products td,
+    #products th {
+        padding: 8px 5px;
+    }
+}
