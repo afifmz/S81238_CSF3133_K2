@@ -1,0 +1,175 @@
+/* Global reset and base page styling */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f4f6f9;
+  color: #1e293b;
+  padding: 20px;
+}
+
+.container {
+  max-width: 820px;
+  margin: 0 auto;
+  background-color: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+}
+
+/* Header styling */
+.header {
+  background-color: #164e63;
+  color: #ffffff;
+  padding: 20px 24px;
+}
+
+.header h1 {
+  margin-bottom: 6px;
+}
+
+/* Section spacing */
+section {
+  padding: 18px 24px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+/* Inputs and buttons with hover effect */
+input[type="text"] {
+  padding: 8px 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 4px;
+  margin: 0 8px;
+  font-size: 14px;
+}
+
+button {
+  background-color: #2563eb;
+  color: #ffffff;
+  border: none;
+  padding: 9px 16px;
+  border-radius: 4px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+button:hover {
+  background-color: #1d4ed8;
+}
+
+#welcomeMsg {
+  margin-top: 10px;
+  font-weight: bold;
+  color: #0f172a;
+}
+
+/* Choice images and VS arena */
+.choice-buttons {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.arena {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 36px;
+  padding: 10px 0;
+}
+
+.fighter {
+  text-align: center;
+}
+
+.fighter .label {
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.fighter img {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 10px;
+  border: 2px solid #cbd5e1;
+  background-color: #f8fafc;
+}
+
+.choice-text {
+  margin-top: 6px;
+  text-transform: capitalize;
+  font-size: 14px;
+  color: #475569;
+}
+
+.vs {
+  font-weight: bold;
+  font-size: 20px;
+  color: #64748b;
+}
+
+/* Result text and scoreboard */
+#result {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 10px;
+  color: grey;
+}
+
+.scoreboard {
+  display: flex;
+  gap: 24px;
+  font-size: 15px;
+}
+
+/* History table styling */
+.history-section h2 {
+  margin-bottom: 12px;
+  font-size: 18px;
+}
+
+table#history {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 14px;
+}
+
+table#history th,
+table#history td {
+  border: 1px solid #cbd5e1;
+  padding: 10px 12px;
+  text-align: center;
+}
+
+table#history th {
+  background-color: #164e63;
+  color: #ffffff;
+}
+
+.action-buttons {
+  display: flex;
+  gap: 10px;
+}
+
+#summaryText {
+  margin-top: 12px;
+  font-weight: bold;
+}
+
+/* Footer styling */
+.footer {
+  background-color: #f8fafc;
+  padding: 14px 24px;
+  font-size: 13px;
+  color: #475569;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+}
