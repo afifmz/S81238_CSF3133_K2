@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dynamic Quiz Application</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="quiz-container">
+    <!-- 1. Header introducing the quiz -->
+    <header class="quiz-header">
+      <h1>Dynamic Web Quiz</h1>
+      <p>Test your knowledge with randomized multiple-choice questions before the timer runs out!</p>
+    </header>
+
+    <main>
+      <!-- 2. Section for questions, answer options, and timer -->
+      <section class="quiz-info" aria-label="Quiz Status">
+        <span id="question-counter">Question 1 of 5</span>
+        <span id="timer" class="timer">Time Left: <strong>15s</strong></span>
+      </section>
+
+      <section class="question-section" aria-label="Question and Options">
+        <h2 id="question-text">Loading question...</h2>
+        <div id="options-container" class="options-list" role="radiogroup" aria-labelledby="question-text"></div>
+      </section>
+
+      <!-- 3. Section for real-time feedback -->
+      <section id="feedback-section" class="feedback-box hidden" aria-live="polite">
+        <p id="feedback-text"></p>
+      </section>
+
+      <!-- 4. Buttons to submit answers and navigate -->
+      <section class="controls-section" aria-label="Quiz Controls">
+        <button id="submit-btn" type="button" class="btn btn-primary">Submit Answer</button>
+        <button id="next-btn" type="button" class="btn btn-secondary hidden">Next Question</button>
+        <button id="restart-btn" type="button" class="btn btn-outline hidden">Restart Quiz</button>
+      </section>
+    </main>
+
+    <!-- 5. Footer to display final score -->
+    <footer id="quiz-footer" class="quiz-footer">
+      <p id="score-display">Current Score: 0</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
