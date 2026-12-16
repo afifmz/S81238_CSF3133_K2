@@ -1,0 +1,132 @@
+/* ==========================================================================
+   1. Theme Variables & Bootstrap Overrides
+   ========================================================================== */
+:root {
+  --bs-primary: #6D28D9;
+  --bs-primary-rgb: 109, 40, 217;
+  --bs-body-font-family: "Inter", Arial, sans-serif;
+  --tz-accent: #FBBF24;
+  --tz-dark-card: #1E1B4B;
+}
+
+/* ==========================================================================
+   2. Typography & Paragraph Spacing
+   ========================================================================== */
+body {
+  font-family: var(--bs-body-font-family);
+  color: #1E1B4B;
+}
+
+h1, h2, h3, .navbar-brand {
+  font-family: "Poppins", Arial, sans-serif;
+}
+
+p {
+  line-height: 1.6;
+}
+
+/* ==========================================================================
+   3. Navigation Bar & Branded Buttons
+   ========================================================================== */
+.tz-navbar {
+  background-color: var(--bs-primary);
+}
+
+.navbar-brand {
+  font-size: 1.4rem;
+  text-align: center;
+}
+
+.tz-navbar .nav-link {
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.tz-navbar .nav-link:hover,
+.tz-navbar .nav-link.active {
+  color: var(--tz-accent);
+  font-weight: 600;
+}
+
+.btn-tz-accent {
+  background-color: var(--tz-accent);
+  border-color: var(--tz-accent);
+  color: #1E1B4B;
+}
+
+.btn-tz-accent:hover,
+.btn-tz-accent:focus {
+  background-color: #F59E0B;
+  border-color: #F59E0B;
+  color: #1E1B4B;
+}
+
+/* ==========================================================================
+   4. Hero Banner with Cover Background
+   ========================================================================== */
+.tz-hero {
+  background-image: linear-gradient(120deg, #3B0764 0%, #6D28D9 60%, #7C3AED 100%);
+  background-size: cover;
+  background-position: center;
+}
+
+.hero-visual-box {
+  background-color: var(--tz-dark-card);
+}
+
+/* ==========================================================================
+   5. Product Cards & Section Accents
+   ========================================================================== */
+.tz-underline {
+  width: 52px;
+  height: 3px;
+  background-color: var(--tz-accent);
+}
+
+.tz-contact-section {
+  background-color: #F5F3FF;
+}
+
+.card {
+  margin-bottom: 20px;
+  border-radius: 10px;
+  overflow: hidden;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.15);
+}
+
+.tz-price {
+  color: var(--bs-primary);
+}
+
+.product-thumb {
+  height: 165px;
+  width: 100%;
+  background-size: cover;
+  background-position: center;
+}
+
+.product-thumb-1 {
+  background-image: linear-gradient(135deg, #A78BFA 0%, #6D28D9 100%);
+}
+
+.product-thumb-2 {
+  background-image: linear-gradient(135deg, #FBBF24 0%, #7C3AED 100%);
+}
+
+.product-thumb-3 {
+  background-image: linear-gradient(135deg, #93C5FD 0%, #312E81 100%);
+}
+
+/* ==========================================================================
+   6. Footer
+   ========================================================================== */
+footer {
+  background-color: #212529;
+  color: #fff;
+  text-align: center;
+  padding: 20px;
+}
